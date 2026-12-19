@@ -1,33 +1,34 @@
+import { FiArrowUp, FiArrowUpRight } from "react-icons/fi";
+import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Education from "@/components/Education";
-import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
-import Experience from "@/components/Experience";
-import Achievements from "@/components/Achievements";
-import Hobbies from "@/components/Hobbies";
-import { GridBackground } from "@/components/ui/GridBackground";
-import AnimatedSection from "@/components/ui/AnimatedSection";
+import Profile from "@/components/Profile";
+import { contact } from "@/data/portfolio";
 
 export default function Home() {
   return (
-    <>
-      <GridBackground>
+    <div id="top">
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Header />
+      <main className="wrap" id="main">
         <Hero />
-      </GridBackground>
-      <main className="mx-auto max-w-5xl px-4">
-        <About />
-        <Education />
-        <Skills />
         <Projects />
-        <Experience />
-        <Achievements />
-        <Hobbies />
-        <AnimatedSection className="my-24 text-center text-xs text-neutral-500">
-          © {new Date().getFullYear()} Mahmudul Hasan Anabil. All rights
-          reserved.
-        </AnimatedSection>
+        <Profile />
       </main>
-    </>
+      <footer id="contact">
+        <div className="wrap">
+          <h2>Let’s talk<span>.</span></h2>
+          <a href={`mailto:${contact.email}`} className="email">
+            {contact.email} <FiArrowUpRight />
+          </a>
+          <div className="footer-row">
+            <small>© {new Date().getFullYear()} Mahmudul Hasan Anabil</small>
+            <a href={contact.github} target="_blank" rel="noreferrer">GitHub <FiArrowUpRight /></a>
+            <a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn <FiArrowUpRight /></a>
+            <a href="#top">Back to top <FiArrowUp /></a>
+          </div>
+        </div>
+      </footer>
+    </div>
   );
 }

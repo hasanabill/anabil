@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mahmudul Hasan Anabil",
-  description: "Mahmudul Hasan Anabil",
+  title: "Mahmudul Hasan Anabil — Full-stack Developer",
+  description:
+    "Projects, experience and experiments in web development, AI and IoT by Mahmudul Hasan Anabil, a full-stack developer based in Dhaka, Bangladesh.",
 };
 
 export default function RootLayout({
@@ -23,10 +24,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased selection:bg-sky-500/20 selection:text-sky-200`}
-      >
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark" } catch {}`,
+          }}
+        />
+      </head>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {children}
       </body>
     </html>

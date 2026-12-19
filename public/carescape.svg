@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#95abe9"/><stop offset=".6" stop-color="#c2dcfc"/><stop offset="1" stop-color="#8e9ee2"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="0" y2="1">
+      <stop stop-color="#5081ff" stop-opacity=".35"/><stop offset="1" stop-color="#5081ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" width="160%" y="-30%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#153368" flood-opacity=".26"/>
+    </filter>
+    <path id="trend" d="M0 85Q40 86 65 64T121 71T188 52T247 56T313 31T379 40T437 16"/>
+    <g id="logo" fill="#3b63f4">
+      <rect x="-6" y="-15" width="12" height="30" rx="4"/>
+      <rect x="-15" y="-6" width="30" height="12" rx="4"/>
+    </g>
+  </defs>
+  <rect width="800" height="490" fill="url(#sky)"/>
+  <g transform="translate(50 69) rotate(-6 350 200)" filter="url(#shadow)">
+    <rect width="700" height="470" rx="20" fill="#f3f6fc"/>
+    <path fill="white" d="M20 0H160V470H0V20Q0 0 20 0"/>
+    <use href="#logo" x="32" y="37"/>
+    <text x="54" y="44" font-size="18" font-weight="700" fill="#1c2846">CareScape</text>
+    <rect x="11" y="85" width="138" height="34" rx="9" fill="#3b63f4"/>
+    <g fill="#4c5874" font-size="12">
+      <text x="42" y="106" fill="white">Overview</text>
+      <text x="42" y="149">Appointments</text>
+      <text x="42" y="191">Patients</text>
+      <text x="42" y="233">Prescriptions</text>
+      <text x="42" y="275">Messages</text>
+      <text x="42" y="317">Settings</text>
+    </g>
+    <path d="M23 96h4v4h-4zM30 96h4v4h-4zm-7 7h4v4h-4zm7 0h4v4h-4z" fill="white"/>
+    <g fill="none" stroke="#637290" stroke-width="1.5">
+      <path d="M23 139h11v11H23zM23 142h11M23 193q5-9 11 0M23 228h11v8H23zm3-3h5v3h-5zM23 266h11v8h-7l-4 3z"/>
+      <circle cx="28.5" cy="184" r="3"/><circle cx="28.5" cy="313" r="5"/>
+    </g>
+    <text x="188" y="48" font-size="23" fill="#172339" font-weight="700">Dashboard</text>
+    <rect x="468" y="24" width="146" height="30" rx="15" fill="white"/>
+    <text x="484" y="43" font-size="11" fill="#8e99b2">Search patients</text>
+    <circle cx="652" cy="38" r="16" fill="#c6d6fe"/>
+    <circle cx="652" cy="34" r="6" fill="#6081ce"/><path d="M642 50q10-19 20 0q-10 8-20 0" fill="#6081ce"/>
+    <rect x="186" y="78" width="152" height="101" rx="12" fill="#345df4"/>
+    <rect x="352" y="78" width="152" height="101" rx="12" fill="#fff"/>
+    <rect x="518" y="78" width="152" height="101" rx="12" fill="#fff"/>
+    <g font-size="13" fill="#465274">
+      <text x="204" y="108" fill="white">Total patients</text>
+      <text x="370" y="108">Appointments</text>
+      <text x="536" y="108">Consultations</text>
+    </g>
+    <g fill="#172339" font-weight="bold">
+      <g font-size="29">
+        <text x="204" y="152" fill="white">1,482</text>
+        <text x="370" y="152">124</text><text x="536" y="152">86</text>
+      </g>
+      <rect x="186" y="195" width="484" height="213" rx="14" fill="#fff"/>
+      <text x="209" y="230" font-size="17">Patient activity</text>
+    </g>
+    <g transform="translate(210 255)">
+      <path d="M0 10H437M0 42H437M0 74H437M0 106H437" stroke="#edf0f5"/>
+      <use href="#trend" stroke="#3869fc" stroke-width="3" fill="none"/>
+      <path d="M0 85Q40 86 65 64T121 71T188 52T247 56T313 31T379 40T437 16V111H0Z" fill="url(#wave)"/>
+      <path d="M0 98Q40 54 91 85T170 81T247 84T325 77T395 79L437 60" fill="none" stroke="#39c6ba" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

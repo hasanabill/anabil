@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490">
+  <defs>
+    <linearGradient id="sunset" x2=".2" y2="1">
+      <stop stop-color="#db6d3e"/><stop offset=".48" stop-color="#ffad63"/>
+      <stop offset=".76" stop-color="#ffe2a0"/><stop offset="1" stop-color="#ff801e"/>
+    </linearGradient>
+    <linearGradient id="land" x2="0" y2="1">
+      <stop stop-color="#63593a"/><stop offset="1" stop-color="#132625"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop stop-color="#fff5db"/><stop offset=".42" stop-color="#f6d7bb"/><stop offset=".48" stop-color="#ce9275"/><stop offset="1" stop-color="#714e4a"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+    <g id="blade">
+      <path d="M-3 0 -6 -38Q-7 -65 0 -161Q11 -84 9 -34L3 0Z" fill="#fff5e2"/>
+      <path d="M0 -161Q11 -84 9 -34L3 0 3 -36Z" fill="#cc947f"/>
+    </g>
+    <g id="turbine">
+      <path d="M-5 0 5 0 10 242H-10Z" fill="url(#steel)"/>
+      <rect x="-9" y="-7" width="22" height="12" rx="4" fill="#80564a"/>
+      <g transform="rotate(28)">
+        <use href="#blade"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/>
+      </g>
+      <circle r="8" fill="#fff6e2"/>
+    </g>
+  </defs>
+  <rect width="800" height="490" fill="url(#sunset)"/>
+  <circle cx="392" cy="305" r="69" fill="#fff2c2"/>
+  <path d="M0 291 80 307 154 290 268 339 345 325 418 344 607 300 800 312V490H0" fill="#e9a468"/>
+  <path d="M0 296Q92 280 185 322T373 362L475 341 606 324 688 280 800 256V490H0" fill="#be7852"/>
+  <path d="M0 336Q169 306 292 363T582 370Q689 340 800 349V490H0" fill="#99634a"/>
+  <use href="#turbine" transform="translate(340 331) scale(.22)"/>
+  <use href="#turbine" transform="translate(256 295) scale(.35)"/>
+  <use href="#turbine" transform="translate(125 265) scale(.45)"/>
+  <path d="M0 351Q159 332 312 375T691 383L800 292V490H0" fill="url(#land)"/>
+  <use href="#turbine" transform="translate(741 241) scale(.64)"/>
+  <use href="#turbine" transform="translate(557 171) scale(.99)"/>
+  <path d="M0 482Q204 424 335 421T568 386Q677 357 800 372V490H0" fill="url(#land)"/>
+  <path d="M0 404Q95 401 229 445T570 490H0" fill="#182825"/>
+  <rect width="800" height="490" filter="url(#grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  <g fill="white" transform="translate(50 55)">
+    <path d="M0 0h12l15 28-6 11zm19 0h24L29 24l-6-10 3-5h-2z"/>
+    <text x="52" y="30" font-family="Arial, sans-serif" font-size="34" letter-spacing="-1.6" font-weight="700">Vector Power</text>
+  </g>
+</svg>
